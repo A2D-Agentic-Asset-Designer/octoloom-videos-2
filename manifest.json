@@ -4,6 +4,31 @@
    "dir": "feat",
    "dur": 110.5,
    "mb": 2.1
+  },
+  "feat-no-code-values": {
+   "dir": "feat",
+   "dur": 69.5,
+   "mb": 1.9
+  },
+  "feat-broker-data-flow": {
+   "dir": "feat",
+   "dur": 34.0,
+   "mb": 1.0
+  },
+  "feat-network-dropdowns": {
+   "dir": "feat",
+   "dur": 25.0,
+   "mb": 0.6
+  },
+  "feat-chat-live-network": {
+   "dir": "feat",
+   "dur": 33.8,
+   "mb": 0.8
+  },
+  "feat-tracer-data-flow": {
+   "dir": "feat",
+   "dur": 36.4,
+   "mb": 1.0
   }
  }
 }
