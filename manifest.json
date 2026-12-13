@@ -34,6 +34,16 @@
    "dir": "feat",
    "dur": 50.7,
    "mb": 1.2
+  },
+  "whats-new-0.9.31": {
+   "dir": "feat",
+   "dur": 291.6,
+   "mb": 11.8
+  },
+  "feat-tracer-request-response": {
+   "dir": "feat",
+   "dur": 43.9,
+   "mb": 1.0
   }
  }
 }
